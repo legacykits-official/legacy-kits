@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090a0b">
+
+    <title>Legacy Kits® | The Football Archive</title>
+    <meta name="description" content="Explore retro football jerseys, iconic club kits and national team collections at Legacy Kits.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header">
+
+    <a href="#home" class="brand">
+        <span>
+            <strong>LEGACY KITS<sup>®</sup></strong>
+            <small>THE FOOTBALL ARCHIVE</small>
+        </span>
+    </a>
+
+<nav class="nav" id="mainNav">
+    <a href="#home">HOME</a>
+    <a href="#categories">CATEGORIES</a>
+    <a href="#products">PRODUCTS</a>
+    <a href="#about">ABOUT US</a>
+    <a href="#faq">FAQ</a>
+</nav>
+
+    <div class="header-actions">
+
+        <button class="bag-btn" onclick="openCart()">
+            BAG <span id="cartCount">0</span>
+        </button>
+
+        <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">
+            ☰
+        </button>
+
+    </div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero-full" id="home">
+
+    <img
+        src="images/images.11jpg.jpg"
+        alt="Legacy Kits Football Jerseys"
+        class="hero-full-image"
+    >
+
+    <a href="#products" class="explore-collection-btn">
+        EXPLORE COLLECTION <span>↗</span>
+    </a>
+
+</section>
+
+
+<!-- CATEGORIES -->
+<section class="categories-section section-padding" id="categories">
+
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">EXPLORE THE ARCHIVE</p>
+            <h2>SHOP BY <span>CATEGORY</span></h2>
+        </div>
+    </div>
+
+    <div class="category-grid">
+
+        <a href="#products" class="category-card" onclick="filterCategory('Retro')">
+            <div class="category-number">01</div>
+            <div>
+                <p>TIMELESS CLASSICS</p>
+                <h3>RETRO</h3>
+                <span>EXPLORE COLLECTION ↗</span>
+            </div>
+        </a>
+
+        <a href="#products" class="category-card" onclick="filterCategory('Club')">
+            <div class="category-number">02</div>
+            <div>
+                <p>THE CLUB CULTURE</p>
+                <h3>CLUB</h3>
+                <span>EXPLORE COLLECTION ↗</span>
+            </div>
+        </a>
+
+        <a href="#products" class="category-card" onclick="filterCategory('National')">
+            <div class="category-number">03</div>
+            <div>
+                <p>PRIDE OF NATIONS</p>
+                <h3>NATIONAL</h3>
+                <span>EXPLORE COLLECTION ↗</span>
+            </div>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- PRODUCTS -->
+<section class="products-section section-padding" id="products">
+
+    <div class="section-heading">
+
+        <div>
+            <p class="eyebrow">THE LATEST SELECTION</p>
+            <h2>OUR <span>COLLECTION</span></h2>
+        </div>
+
+        <button class="view-all-btn" onclick="filterCategory('All')">
+            VIEW ALL ↗
+        </button>
+
+    </div>
+
+
+    <!-- CATEGORY FILTERS -->
+    <div class="filter-bar">
+
+        <button class="filter-btn active" onclick="filterCategory('All', this)">
+            ALL
+        </button>
+
+        <button class="filter-btn" onclick="filterCategory('Retro', this)">
+            RETRO
+        </button>
+
+        <button class="filter-btn" onclick="filterCategory('Club', this)">
+            CLUB
+        </button>
+
+        <button class="filter-btn" onclick="filterCategory('National', this)">
+            NATIONAL
+        </button>
+
+    </div>
+
+
+    <!-- SEARCH -->
+    <div class="product-search">
+        <input
+            type="search"
+            id="productSearch"
+            placeholder="Search jerseys, teams or players..."
+            oninput="searchProducts()"
+        >
+    </div>
+
+
+    <div class="product-grid" id="productGrid"></div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="about-section section-padding" id="about">
+
+    <div class="about-content">
+
+        <p class="eyebrow">OUR STORY</p>
+
+        <h2>MORE THAN A <span>JERSEY.</span></h2>
+
+        <p>
+            Football is more than a game. It is history,
+            passion and unforgettable memories.
+            Legacy Kits brings iconic football jerseys
+            together for those who live the culture.
+        </p>
+
+        <p class="about-signature">LEGACY KITS® — THE FOOTBALL ARCHIVE</p>
+
+    </div>
+
+</section>
+
+
+<!-- FAQ -->
+<section class="faq-section section-padding" id="faq">
+
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">NEED TO KNOW</p>
+            <h2>FREQUENTLY ASKED <span>QUESTIONS</span></h2>
+        </div>
+    </div>
+
+    <div class="faq-list">
+
+        <details>
+            <summary>How can I place an order?</summary>
+            <p>Select your jersey, choose your size and quantity, then add it to your bag. You can complete your order through WhatsApp.</p>
+        </details>
+
+        <details>
+            <summary>What sizes are available?</summary>
+            <p>Available sizes are displayed on each product page. Please check the size options before ordering.</p>
+        </details>
+
+        <details>
+            <summary>Do you deliver across India?</summary>
+            <p>Yes, we accept orders for delivery across India. Shipping charges are calculated separately.</p>
+        </details>
+
+        <details>
+            <summary>How can I contact Legacy Kits?</summary>
+            <p>You can contact us directly through WhatsApp using the order option on our website.</p>
+        </details>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-top">
+
+        <div class="footer-brand">
+            <h2>LEGACY KITS<sup>®</sup></h2>
+            <p>THE FOOTBALL ARCHIVE</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#home">HOME</a>
+            <a href="#products">SHOP NOW</a>
+            <a href="#categories">CATEGORIES</a>
+            <a href="#about">ABOUT US</a>
+            <a href="#faq">FAQ</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 LEGACY KITS®. ALL RIGHTS RESERVED.</p>
+        <p>FOOTBALL. FOREVER.</p>
+    </div>
+
+</footer>
+
+
+<!-- CART OVERLAY -->
+<div class="overlay" id="cartOverlay" onclick="overlayClose(event)">
+
+    <div class="cart-panel">
+
+        <div class="cart-header">
+
+            <div>
+                <p class="eyebrow">YOUR SELECTION</p>
+                <h2>YOUR BAG <span id="cartCountTitle">0</span></h2>
+            </div>
+
+            <button class="close-btn" onclick="closeCart()">✕</button>
+
+        </div>
+
+        <div class="cart-items" id="cartItems"></div>
+
+        <div class="cart-footer">
+
+            <div class="cart-total">
+                <span>SUBTOTAL</span>
+                <strong id="cartTotal">₹0</strong>
+            </div>
+
+            <p>Shipping charges calculated separately.</p>
+
+            <button class="checkout-btn" onclick="checkout()">
+                ORDER VIA WHATSAPP ↗
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
