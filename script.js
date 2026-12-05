@@ -382,8 +382,8 @@ const products = [
     category: "Club",
     type: "Current",
     price: 399,
-    image: "images/Inter-milan-lautaro-10-front.jpg.jpg",
-    backImage: "images/Inter-milan-lautaro-10-back.jpg.jpg"
+    image: "images/inter-milan-lautaro-10-front.jpg.jpg",
+    backImage: "images/inter-milan-lautaro-10-back.jpg.jpg"
 },
 ];
 
